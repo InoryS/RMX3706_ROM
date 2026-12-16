@@ -162,6 +162,17 @@ X-Gateway-Host: 218245a571c452294085cd13c65d521e3f49ef0cb03627023ff6a5beac0b0590
 <br>
 <br>
 
+#### RMX3706_16.0.5.1320(CN01)
+GT NEO5 RMX3706 China Full OTA H.45
+
+Realme UI 7， Andriod 16
+
+"md5": "e5c6f5837207fb6756a2ec59cb6cbca9",
+
+https://component-ota-cn.allawntech.com/downloadCheck?c=bf8345e7814347e8d5065169e22c3070&p=a6c78fdd3654888a3cced9ab419f3862c278fde01f3254a3d1ec5abd902e51c7eeeb37dce42c662fee3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b3715b3daa301a5c5764fc3b6e3339cb92e7339ee6490&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6b1272bb350d39017fff6400&taste=0&supportDLTaste=0&mode=1&tr=auto&s=ed27e2f77dde24a3a47fec94e8cc8261
+
+<br>
+
 #### RMX3706_16.0.3.503(CN01)
 GT NEO5 RMX3706 China Full OTA H.42
 
